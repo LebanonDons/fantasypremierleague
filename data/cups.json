@@ -8,14 +8,12 @@
           { "home": "Crystal Palace FC", "away": "Inter Pali", "homeScore": 195, "awayScore": 163 },
           { "home": "Exeter City FC", "away": "SDFC", "homeScore": 185, "awayScore": 112 },
           { "home": "Frank FC", "away": "Chicken Ball FC", "homeScore": 151, "awayScore": 142 },
-          { "home": "United We Blank", "away": "King FC", "homeScore": 134, "awayScore": 87 },
+          { "home": "United We Blank", "away": "THE KING FC", "homeScore": 134, "awayScore": 87 }
         ]
       }
     ]
-  }
+  },
+  "champions-league": { "rounds": [] },
+  "fa-cup": { "rounds": [] }
 }
-  "champions-league": { "rounds": [] },
-  "fa-cup": { "rounds": [] }
-  "champions-league": { "rounds": [] },
-  "fa-cup": { "rounds": [] }
 
