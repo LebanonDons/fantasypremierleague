@@ -10,10 +10,19 @@
           { "home": "Frank FC", "away": "Chicken Ball FC", "homeScore": 151, "awayScore": 142 },
           { "home": "United We Blank", "away": "THE KING FC", "homeScore": 134, "awayScore": 87 }
         ]
+      },
+      {
+        "name": "Quarter-finals",
+        "week": 14,
+        "ties": [
+          { "home": "Crystal Palace FC", "away": "Galácticos FC", "homeScore": 168, "awayScore": 142 },
+          { "home": "Exeter City FC", "away": "Sporting Kenny", "homeScore": 103, "awayScore": 116 },
+          { "home": "Frank FC", "away": "MØ Problems FC", "homeScore": 173, "awayScore": 98 },
+          { "home": "United We Blank", "away": "West Jamón United", "homeScore": 78, "awayScore": 114 }
+        ]
       }
     ]
   },
   "champions-league": { "rounds": [] },
   "fa-cup": { "rounds": [] }
 }
-
